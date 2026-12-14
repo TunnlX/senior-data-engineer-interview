@@ -3,6 +3,10 @@
   "build": { "dockerfile": "Dockerfile" },
   "postCreateCommand": "uv sync --locked --no-python-downloads",
   "waitFor": "postCreateCommand",
+  "forwardPorts": [4200],
+  "portsAttributes": {
+    "4200": { "label": "Prefect", "onAutoForward": "silent" }
+  },
   "customizations": {
     "vscode": {
       "extensions": ["ms-python.python", "GitHub.copilot-chat"],

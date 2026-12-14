@@ -18,3 +18,13 @@ The files under `data/` are synthetic. Keep the originals intact. Write your wor
 - If you prefer uv, use `uv run --locked --offline --no-cache python your_script.py`.
 
 Leave a way to rerun what you built. Be ready to show what you trust and what still needs work.
+
+### Optional orchestration
+
+Prefect is installed. You can run a flow as a Python script without any setup.
+
+If you want the dashboard, use two terminals from the project root.
+
+1. Run `.venv/bin/prefect --no-prompt server start` and leave it running.
+2. In the second terminal, run `export PREFECT_API_URL=http://127.0.0.1:4200/api`, then run your script.
+3. Open port 4200 from the Codespaces **Ports** panel or visit [localhost:4200](http://localhost:4200) locally.
