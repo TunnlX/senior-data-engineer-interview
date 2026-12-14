@@ -1,4 +1,5 @@
 .venv/
+.vscode/settings.json
 .prefect/
 __pycache__/
 *.pyc
